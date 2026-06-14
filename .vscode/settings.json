@@ -1,0 +1,7 @@
+{
+    "python.defaultInterpreterPath": "${workspaceFolder}/trading_bot/venv/bin/python",
+    "python.analysis.extraPaths": [
+        "${workspaceFolder}/trading_bot",
+        "${workspaceFolder}/trading_bot/venv/lib/python3.9/site-packages"
+    ]
+}
